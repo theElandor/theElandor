@@ -8,6 +8,7 @@
 + 📉 [Gradient descent](https://github.com/theElandor/GradientDescent) implementation done from scratch with numpy;
 
 ### Puzzles
++ ❄️ [Advent of Code 2026](https://github.com/theElandor/aoc2026);
 + 🎁 [Advent of Code 2025](https://github.com/theElandor/aoc2025);
 + 🎄 [Advent of Code 2024](https://github.com/theElandor/aoc2024);
 + 🌊 [Codyssi 2025](https://github.com/theElandor/codyssi2025);
